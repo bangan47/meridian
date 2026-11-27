@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Meridian</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+</head>
+<body class="auth">
+  <aside class="auth-art" aria-hidden="true">
+    <div class="orb"><span></span><span></span><span></span><b data-logo-lg></b></div>
+    <div class="float-cards">
+      <div class="fc" style="--c:#5de4ff;--d:0s"><i>A</i><div><b>Attendance notice</b><span>Grade 3 · just now</span></div></div>
+      <div class="fc" style="--c:#ff7ad9;--d:1.2s"><i>G</i><div><b>New grade · Forces quiz</b><span>Grade 8 Science</span></div></div>
+      <div class="fc" style="--c:#b6f36a;--d:2.4s"><i>✓</i><div><b>Conference booked</b><span>Thu · 14:40 your time</span></div></div>
+    </div>
+    <div class="auth-quote">
+      <p>“The conversation about your child shouldn't end at the school gate.”</p>
+      <span class="mono">Meridian · School ↔ Home</span>
+    </div>
+  </aside>
+  <main class="auth-main">
+    <a class="logo" href="/"><span data-logo></span><span><b>Meridian</b><i>School · Home</i></span></a>
+    <div class="auth-box">
+      <p class="eyebrow who">Families · Students · Teachers · Administrators</p>
+      <h1 id="hello">Welcome back.</h1>
+      <p class="sub" id="helloSub">One sign-in for everyone. Use the username and password from your school and Meridian opens the right portal for you.</p>
+      <form id="loginForm" class="stack" autocomplete="on">
+        <label class="field"><span>Username</span><input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+        <label class="field"><span>Password</span>
+          <div class="pw-wrap"><input name="password" type="password" autocomplete="current-password" required>
+          <button type="button" class="pw-toggle" data-toggle>Show</button></div>
+        </label>
+        <p class="form-error" id="err" role="alert"></p>
+        <button class="btn aurora block" id="go">Sign in</button>
+      </form>
+      <p class="auth-help">Forgot your login? Your school office can reset it in seconds.</p>
+
+      <div class="demo hidden" id="demo">
+        <div class="demo-head"><span class="chip lime">Live demo</span><b>Explore a fictional school</b></div>
+        <p>Step into Alder Point International School as any role. One click, no sign-up.</p>
+        <div class="demo-btns">
+          <button class="btn ghost sm" data-demo="parent">Parent</button>
+          <button class="btn ghost sm" data-demo="student">Student</button>
+          <button class="btn ghost sm" data-demo="teacher">Teacher</button>
+          <button class="btn ghost sm" data-demo="admin">Administrator</button>
+        </div>
+        <details class="demo-creds"><summary>Demo usernames &amp; password</summary><div id="demoCreds"></div></details>
+      </div>
+    </div>
+    <p class="auth-foot"><span id="signupLink">New to Meridian? <a href="/register">Create your school →</a></span> <a class="auth-back" href="/">← Back to the website</a></p>
+  </main>
+  <script src="/assets/js/common.js"></script>
+  <script src="/assets/js/auth.js"></script>
+</body>
+</html>

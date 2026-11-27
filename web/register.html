@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create your school · Meridian</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+</head>
+<body class="auth">
+  <aside class="auth-art" aria-hidden="true">
+    <div class="orb"><span></span><span></span><span></span><b data-logo-lg></b></div>
+    <div class="steps-art">
+      <div><em>01</em><b>Create your school</b><span>You become its first administrator.</span></div>
+      <div><em>02</em><b>Add teachers &amp; families</b><span>Meridian generates their logins.</span></div>
+      <div><em>03</em><b>Build classes, K–12</b><span>Enroll students and link guardians.</span></div>
+      <div><em>04</em><b>Start the conversation</b><span>Post your first announcement.</span></div>
+    </div>
+  </aside>
+  <main class="auth-main wide">
+    <a class="logo" href="/"><span data-logo></span><span><b>Meridian</b><i>School · Home</i></span></a>
+    <div class="auth-box">
+      <h1>Create your school.</h1>
+      <p class="sub">Takes about a minute. You can change everything later in School settings.</p>
+      <form id="registerForm" class="stack" autocomplete="on">
+        <p class="form-section mono">The school</p>
+        <label class="field"><span>School name</span><input name="school_name" required minlength="2" maxlength="120" placeholder="e.g. Riverside Primary School"></label>
+        <div class="grid2">
+          <label class="field"><span>Country</span><input name="country" list="countries" maxlength="80" placeholder="Country"></label>
+          <label class="field"><span>City</span><input name="city" maxlength="80" placeholder="City"></label>
+        </div>
+        <div class="grid2">
+          <label class="field"><span>Time zone</span><select name="timezone" id="tzSelect"></select></label>
+          <label class="field"><span>Main language</span><select name="language" id="langSelect"></select></label>
+        </div>
+        <p class="form-section mono">You, the administrator</p>
+        <div class="grid2">
+          <label class="field"><span>Your name</span><input name="admin_name" required minlength="2" maxlength="80" autocomplete="name"></label>
+          <label class="field"><span>Email <small>(optional)</small></span><input name="email" type="email" maxlength="120" autocomplete="email"></label>
+        </div>
+        <label class="field"><span>Username</span><input name="username" required minlength="3" maxlength="40" pattern="[A-Za-z0-9._\-]{3,40}" autocapitalize="none" spellcheck="false" autocomplete="username"><small>Letters, numbers, dots, dashes and underscores.</small></label>
+        <div class="grid2">
+          <label class="field"><span>Password</span><input name="password" type="password" required minlength="10" autocomplete="new-password"><small>At least 10 characters.</small></label>
+          <label class="field"><span>Confirm password</span><input name="confirm" type="password" required minlength="10" autocomplete="new-password"></label>
+        </div>
+        <p class="form-error" id="err" role="alert"></p>
+        <button class="btn aurora block" id="go">Create school &amp; sign in</button>
+      </form>
+      <datalist id="countries"></datalist>
+    </div>
+    <p class="auth-foot"><span>Already on Meridian? <a href="/login">Sign in →</a></span> <a class="auth-back" href="/">← Back to the website</a></p>
+  </main>
+  <script src="/assets/js/common.js"></script>
+  <script src="/assets/js/auth.js"></script>
+</body>
+</html>

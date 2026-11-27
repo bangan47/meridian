@@ -1,0 +1,14 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Personal / local-only — never publish
+weekly-agent/
+.claude/
+
+# Mobile build output
+mobile/node_modules/
+mobile/.expo/
+mobile/expo-go-qr.png

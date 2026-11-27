@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meridian · Where school and home meet</title>
+  <meta name="description" content="Meridian connects teachers and families in every K–12 school, everywhere: two-way messages, live progress, attendance notices and conference booking, in every language and time zone.">
+  <meta name="theme-color" content="#05060b">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body class="site">
+
+<div class="progress-line" id="progressLine" aria-hidden="true"></div>
+
+<nav class="topnav" id="topnav">
+  <a class="logo" href="/" aria-label="Meridian home"><span data-logo></span><span><b>Meridian</b><i>School · Home</i></span></a>
+  <div class="topnav-links">
+    <a href="#signals">Platform</a>
+    <a href="#day">A day in sync</a>
+    <a href="#grades">K–12</a>
+    <a href="#portals">Portals</a>
+    <a href="#world">Worldwide</a>
+    <a href="#trust">Privacy</a>
+  </div>
+  <div class="topnav-cta">
+    <a class="btn ghost sm hide-sm" href="/register">Add your school</a>
+    <a class="btn sm" href="/login">Sign in</a>
+  </div>
+</nav>
+
+<main>
+  <!-- ───────── HERO ───────── -->
+  <section class="scene hero" data-scene="hero">
+    <div class="sticky">
+      <div class="glow a1"></div><div class="glow a2"></div><div class="glow a3"></div>
+      <canvas class="stars" id="stars" aria-hidden="true"></canvas>
+      <div class="giant" aria-hidden="true"><span>M</span><span>E</span><span>R</span><span>I</span><span>D</span><span>I</span><span>A</span><span>N</span></div>
+      <div class="globe-wrap" id="globeWrap" aria-hidden="true">
+        <canvas id="globe"></canvas>
+        <div class="globe-ring r1"></div><div class="globe-ring r2"></div>
+        <div class="ping-cards" id="pingCards"></div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">K–12 · Families · Students · Teachers · Schools — worldwide</p>
+        <h1>School and home,<br><span class="serif grad">finally in sync.</span></h1>
+        <p class="lede">Meridian is one calm, secure place where teachers and families talk, from the first day of kindergarten to graduation. Messages, progress, attendance and conferences, in every language and every time zone.</p>
+        <div class="finder" role="group" aria-label="At a glance">
+          <div class="finder-item"><span>Grades</span><b>K – 12</b></div>
+          <div class="finder-item"><span>Portals</span><b>Family · Student · Staff</b></div>
+          <div class="finder-item"><span>Languages</span><b>Every family's own</b></div>
+          <div class="finder-item"><span>Time zones</span><b>All of them</b></div>
+          <a class="finder-go" href="/login" aria-label="Explore the live demo"><span>Live demo</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#manifesto" id="scrollCue" aria-label="Scroll down to explore">
+        <span class="cue-mouse"><i></i></span><span>Scroll to explore</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ───────── MANIFESTO ───────── -->
+  <section class="scene manifesto" id="manifesto" data-scene="manifesto">
+    <div class="sticky">
+      <p class="eyebrow">Why Meridian</p>
+      <p class="manifesto-text" id="manifestoText">Every child's education is a *conversation* — between the teachers who see them every day and the *families* who know them best. Meridian keeps that conversation going, from kindergarten to graduation, in every language, *everywhere.*</p>
+    </div>
+  </section>
+
+  <!-- ───────── FOUR SIGNALS ───────── -->
+  <section class="scene signals" id="signals" data-scene="signals">
+    <div class="sticky">
+      <div class="signals-grid">
+        <div class="signals-copy">
+          <p class="eyebrow">The platform</p>
+          <h2>Four signals.<br><span class="serif grad">One clear line.</span></h2>
+          <ol class="signals-list" id="signalsList">
+            <li class="active"><span>01</span><div><b>Messages</b><p>Two-way threads between families and every teacher. Each family's preferred language is shown up front, so nobody is lost in translation, and every reply lands in the same thread.</p></div></li>
+            <li><span>02</span><div><b>Progress</b><p>Grades and teacher comments appear the moment they're posted. When a score dips, a teacher can start a gentle check-in with one tick, long before report-card day.</p></div></li>
+            <li><span>03</span><div><b>Presence</b><p>Attendance in seconds. If a child is marked absent or late, their family hears about it right away and can reply with the reason in the same conversation.</p></div></li>
+            <li><span>04</span><div><b>Conferences</b><p>Teachers publish slots, in person, by phone or on video. Families book in a tap and see every time in their own time zone, wherever in the world they are.</p></div></li>
+          </ol>
+        </div>
+        <div class="signals-stage" id="signalsStage">
+          <div class="stage-grid"></div>
+          <div class="art art-0 on">
+            <div class="bubble l"><i>KT</i><p>Meera's freezing-point idea is great. Try comparing salt with sugar!</p></div>
+            <div class="bubble r"><p>She's thrilled. Thank you! 🙏</p></div>
+            <div class="bubble l small"><i>KT</i><p>Prefers: Hindi · Seen 2m ago</p></div>
+          </div>
+          <div class="art art-1">
+            <svg viewBox="0 0 400 300" class="chart"><defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#5de4ff"/><stop offset=".5" stop-color="#9b8cff"/><stop offset="1" stop-color="#ff7ad9"/></linearGradient><linearGradient id="cf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9b8cff" stop-opacity=".35"/><stop offset="1" stop-color="#9b8cff" stop-opacity="0"/></linearGradient></defs>
+              <g stroke="rgba(255,255,255,.07)"><path d="M20 60h360M20 120h360M20 180h360M20 240h360"/></g>
+              <path d="M20 200 C70 190 90 150 140 160 S220 210 250 170 320 90 380 70 V260 H20Z" fill="url(#cf)"/>
+              <path class="draw" d="M20 200 C70 190 90 150 140 160 S220 210 250 170 320 90 380 70" fill="none" stroke="url(#cg)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="250" cy="170" r="7" fill="#ff6b81"/><circle cx="380" cy="70" r="8" fill="#b6f36a"/>
+            </svg>
+            <div class="mini-card"><span class="chip rose">64% · Forces quiz</span><p>Check-in sent to family</p></div>
+          </div>
+          <div class="art art-2">
+            <div class="roll">
+              <div><i class="p"></i><b>Aarav S.</b><span>Present</span></div>
+              <div><i class="p"></i><b>Kofi M.</b><span>Present</span></div>
+              <div><i class="t"></i><b>Mateo H.</b><span>Late · family notified</span></div>
+              <div><i class="p"></i><b>Rafael M.</b><span>Present</span></div>
+              <div><i class="a"></i><b>Isla M.</b><span>Absent · family notified</span></div>
+            </div>
+          </div>
+          <div class="art art-3">
+            <div class="slots">
+              <b>Thu · Conference week</b>
+              <div class="slot-row"><span>14:00</span><span class="taken">Booked</span></div>
+              <div class="slot-row"><span>14:20</span><span class="open">Open · Lab 2</span></div>
+              <div class="slot-row"><span>14:40</span><span class="mine">You · Meera</span></div>
+              <div class="slot-row"><span>18:00</span><span class="open">Video call</span></div>
+              <small>Shown in your time zone · <em data-tz></em></small>
+            </div>
+          </div>
+          <div class="signals-progress"><i id="signalsBar"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── A DAY IN SYNC ───────── -->
+  <section class="scene day" id="day" data-scene="day">
+    <div class="sticky">
+      <div class="day-head">
+        <p class="eyebrow">A day in sync</p>
+        <h2>From first bell<br><span class="serif grad">to goodnight.</span></h2>
+      </div>
+      <div class="day-track" id="dayTrack">
+        <article class="day-card" style="--c:#5de4ff"><span class="t">07:58</span><h3>Attendance taken</h3><p>Grade 3 checked in with a tap. One family gets a note that their child hasn't arrived and replies, "on our way!"</p><div class="dc-foot"><span class="chip cyan">Presence</span></div></article>
+        <article class="day-card" style="--c:#9b8cff"><span class="t">09:40</span><h3>Class post</h3><p>"Water-cycle-in-a-bag experiments today!" Every Grade 3 family sees it, and dinner has a topic.</p><div class="dc-foot"><span class="chip violet">Announcements</span></div></article>
+        <article class="day-card" style="--c:#ff7ad9"><span class="t">12:15</span><h3>Grades returned</h3><p>The forces quiz is back with comments. One score dipped, so the teacher ticks "check in with family."</p><div class="dc-foot"><span class="chip pink">Progress</span></div></article>
+        <article class="day-card" style="--c:#b6f36a"><span class="t">15:30</span><h3>A parent replies</h3><p>"Thanks for flagging it. We'll go through free-body diagrams this weekend." One thread, both sides.</p><div class="dc-foot"><span class="chip lime">Messages</span></div></article>
+        <article class="day-card" style="--c:#ffc56b"><span class="t">17:05</span><h3>Conference booked</h3><p>A family abroad picks Thursday's video slot, shown at 22:20 their time. The teacher sees the topic in advance.</p><div class="dc-foot"><span class="chip amber">Conferences</span></div></article>
+        <article class="day-card" style="--c:#5de4ff"><span class="t">19:30</span><h3>Permission given</h3><p>The field trip form is acknowledged by 21 of 24 families. The admin sees exactly who still needs a nudge.</p><div class="dc-foot"><span class="chip cyan">Acknowledgements</span></div></article>
+        <article class="day-card" style="--c:#9b8cff"><span class="t">21:00</span><h3>Quiet hours</h3><p>The school sets its own quiet hours. Meridian reminds everyone that a late message can wait until morning.</p><div class="dc-foot"><span class="chip violet">Wellbeing</span></div></article>
+      </div>
+      <p class="day-note mono">Times shown are an example day.</p>
+    </div>
+  </section>
+
+  <!-- ───────── K → 12 ───────── -->
+  <section class="scene grades" id="grades" data-scene="grades">
+    <div class="sticky">
+      <div class="grades-grid">
+        <div class="grades-num" aria-hidden="true">
+          <svg viewBox="0 0 200 200" class="grades-ring"><circle cx="100" cy="100" r="92" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="2"/><circle id="gradesArc" cx="100" cy="100" r="92" fill="none" stroke="url(#ga)" stroke-width="3" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" transform="rotate(-90 100 100)"/><defs><linearGradient id="ga"><stop offset="0" stop-color="#5de4ff"/><stop offset=".5" stop-color="#9b8cff"/><stop offset="1" stop-color="#ff7ad9"/></linearGradient></defs></svg>
+          <b id="gradeBig">K</b>
+          <span id="gradeSmall" class="mono">Kindergarten</span>
+        </div>
+        <div class="grades-copy">
+          <p class="eyebrow">Kindergarten to graduation</p>
+          <h2>Grows up<br><span class="serif grad">with your child.</span></h2>
+          <div class="bands" id="bands">
+            <div class="band on" data-from="0" data-to="2"><b>Early years · K–2</b><p>One homeroom teacher, many small moments. Daily notes, reading logs and the occasional "guess what we found in the garden."</p></div>
+            <div class="band" data-from="3" data-to="5"><b>Elementary · 3–5</b><p>Homework, spelling, first projects. Families see each assignment and the comment that came with it.</p></div>
+            <div class="band" data-from="6" data-to="8"><b>Middle school · 6–8</b><p>Suddenly six teachers. Students get their own login and planner, and families still see every subject, grade and teacher in one view.</p></div>
+            <div class="band" data-from="9" data-to="12"><b>High school · 9–12</b><p>Tests, essays, university evenings. Students message teachers themselves and own their planner, while families stay in the loop.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── PORTALS ───────── -->
+  <section class="portals" id="portals">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Four portals · one sign-in</p>
+        <h2>A view built<br><span class="serif grad">for every role.</span></h2>
+      </div>
+      <div class="portal-cards">
+        <article class="pcard reveal" style="--c1:#5de4ff;--c2:#9b8cff">
+          <div class="pcard-top"><span class="pcard-icon" data-icon="child"></span><span class="chip cyan">Parent portal</span></div>
+          <h3>For families</h3>
+          <ul>
+            <li>Every child, every class, every teacher</li>
+            <li>Live grades with teacher comments</li>
+            <li>Attendance history and instant absence notes</li>
+            <li>Book conferences in your own time zone</li>
+            <li>Acknowledge permission slips in one tap</li>
+          </ul>
+          <button class="btn aurora block" data-demo="parent">Explore as a parent</button>
+        </article>
+        <article class="pcard reveal" style="--c1:#b6f36a;--c2:#5de4ff">
+          <div class="pcard-top"><span class="pcard-icon" data-icon="spark"></span><span class="chip lime">Student portal · 6–12</span></div>
+          <h3>For students</h3>
+          <ul>
+            <li>A planner of everything due, across every class</li>
+            <li>Grades and teacher feedback as soon as they're posted</li>
+            <li>Message teachers directly, with family kept in the loop</li>
+            <li>Class announcements and the school calendar</li>
+            <li>Their own login from grade 6, set up by the school</li>
+          </ul>
+          <button class="btn aurora block" data-demo="student">Explore as a student</button>
+        </article>
+        <article class="pcard reveal" style="--c1:#9b8cff;--c2:#ff7ad9">
+          <div class="pcard-top"><span class="pcard-icon" data-icon="book"></span><span class="chip violet">Teacher portal</span></div>
+          <h3>For teachers</h3>
+          <ul>
+            <li>Rosters with each family's language and contacts</li>
+            <li>Gradebook with optional family check-ins</li>
+            <li>One-tap attendance that notifies families</li>
+            <li>Class announcements and events</li>
+            <li>Publish conference slots and see bookings</li>
+          </ul>
+          <button class="btn aurora block" data-demo="teacher">Explore as a teacher</button>
+        </article>
+        <article class="pcard reveal" style="--c1:#ff7ad9;--c2:#ffc56b">
+          <div class="pcard-top"><span class="pcard-icon" data-icon="school"></span><span class="chip pink">Admin portal</span></div>
+          <h3>For school leaders</h3>
+          <ul>
+            <li>Enroll students and link their families</li>
+            <li>Create teacher and parent logins in seconds</li>
+            <li>Build classes for every grade, K–12</li>
+            <li>School-wide or grade-wide urgent notices</li>
+            <li>Engagement, attendance and message insights</li>
+          </ul>
+          <button class="btn aurora block" data-demo="admin">Explore as an admin</button>
+        </article>
+      </div>
+      <p class="fine reveal mono">The demo opens a fictional school with sample families. Nothing you change there affects anyone real.</p>
+    </div>
+  </section>
+
+  <!-- ───────── DEVICE SHOWCASE ───────── -->
+  <section class="scene showcase" data-scene="showcase">
+    <div class="sticky">
+      <div class="wrap showcase-grid">
+        <div class="showcase-copy">
+          <p class="eyebrow">Inside the portal</p>
+          <h2>Calm by design.<br><span class="serif grad">Fast when it matters.</span></h2>
+          <p>No feeds to scroll and no noise. The home screen shows what needs you today: an unread note, a permission slip, a slot to book. Everything else stays one tap away.</p>
+          <div class="role-tabs" id="roleTabs"><span class="on">Parent</span><span>Student</span><span>Teacher</span><span>Admin</span></div>
+        </div>
+        <div class="device" id="device" aria-hidden="true">
+          <div class="device-bar"><i></i><i></i><i></i><span class="mono">meridian / app</span></div>
+          <div class="device-screens">
+            <div class="dscreen on">
+              <div class="d-side"><b></b><i class="on"></i><i></i><i></i><i></i><i></i></div>
+              <div class="d-main">
+                <div class="d-hello"><b>Good evening, Priya</b><span>Aarav · Grade 3 &nbsp;·&nbsp; Meera · Grade 8</span></div>
+                <div class="d-alert"><span>⚑</span>Permission needed: Grade 8 trip to the Oceanário<em>Acknowledge</em></div>
+                <div class="d-kids"><div><i style="--c:#5de4ff">A</i><b>94%</b><span>avg · 98% present</span></div><div><i style="--c:#ff7ad9">M</i><b>87%</b><span>avg · 96% present</span></div></div>
+                <div class="d-msg"><i>KT</i><div><b>Kenji Tanaka</b><span>Also, the forces quiz was a little rushed…</span></div><em>1</em></div>
+              </div>
+            </div>
+            <div class="dscreen">
+              <div class="d-side"><b></b><i></i><i></i><i class="on"></i><i></i><i></i></div>
+              <div class="d-main">
+                <div class="d-hello"><b>Hey Meera, 3 things due this week</b><span>Grade 8 · Assignments</span></div>
+                <div class="d-roll"><div><b>Science fair: materials list</b><em class="a" style="width:auto;padding:0 8px">Tomorrow</em></div><div><b>Problem set: volume of prisms</b><em class="t" style="width:auto;padding:0 8px">In 4 days</em></div><div><b>Science fair: display board</b><em class="p" style="width:auto;padding:0 8px;background:var(--cyan)">In 9 days</em></div></div>
+                <div class="d-msg"><i>KT</i><div><b>Kenji Tanaka · your family is included</b><span>Let's use a salt-and-ice bath instead…</span></div><em>1</em></div>
+              </div>
+            </div>
+            <div class="dscreen">
+              <div class="d-side"><b></b><i></i><i class="on"></i><i></i><i></i><i></i></div>
+              <div class="d-main">
+                <div class="d-hello"><b>Grade 8 Science · Attendance</b><span>Tue · Lab 2 · 5 students</span></div>
+                <div class="d-roll"><div><b>Elijah Park</b><em class="p">P</em></div><div><b>Freja Johansson</b><em class="p">P</em></div><div><b>Hana Watanabe</b><em class="t">T</em></div><div><b>Meera Sharma</b><em class="p">P</em></div><div><b>Omar Al-Sayed</b><em class="a">A</em></div></div>
+                <div class="d-save">Save · notify 2 families</div>
+              </div>
+            </div>
+            <div class="dscreen">
+              <div class="d-side"><b></b><i class="on"></i><i></i><i></i><i></i><i></i></div>
+              <div class="d-main">
+                <div class="d-hello"><b>Alder Point · Overview</b><span>This week across K–12</span></div>
+                <div class="d-stats"><div><b>21</b><span>students</span></div><div><b>83%</b><span>families active</span></div><div><b>95%</b><span>attendance</span></div></div>
+                <div class="d-bars"><i style="--h:30%"></i><i style="--h:52%"></i><i style="--h:40%"></i><i style="--h:76%"></i><i style="--h:64%"></i><i style="--h:90%"></i><i style="--h:70%"></i><i style="--h:84%"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── WORLDWIDE ───────── -->
+  <section class="world" id="world">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Worldwide by default</p>
+        <h2>Every language.<br><span class="serif grad">Every time zone.</span></h2>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-row" data-words="Hello · Hola · Bonjour · 你好 · नमस्ते · مرحبا · Olá · こんにちは · Hallo · Ciao · Jambo · Sawubona · 안녕하세요 · Merhaba · Xin chào · Cześć · Hej · Привіт · שלום · Kamusta"></div>
+      <div class="marquee-row rev" data-words="Thank you · Gracias · Merci · 谢谢 · धन्यवाद · شكرا · Obrigado · ありがとう · Danke · Grazie · Asante · Ngiyabonga · 감사합니다 · Teşekkürler · Cảm ơn · Dziękuję · Tack · Дякую · תודה · Salamat"></div>
+    </div>
+    <div class="wrap">
+      <div class="world-facts">
+        <div class="fact reveal"><span class="fact-icon" data-icon="lang"></span><b>Language-aware</b><p>Every family chooses a preferred language. Teachers see it on every roster and conversation, so they know when to bring in an interpreter.</p></div>
+        <div class="fact reveal"><span class="fact-icon" data-icon="globe"></span><b>Local time, always</b><p>Times are stored once and shown in each reader's own time zone. You're browsing from <em class="mono" data-tz></em> right now.</p></div>
+        <div class="fact reveal"><span class="fact-icon" data-icon="phone"></span><b>No app to install</b><p>Meridian runs in any modern browser on any phone, tablet or computer, so families on older devices aren't left behind.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── TRUST ───────── -->
+  <section class="trust" id="trust">
+    <div class="wrap">
+      <div class="trust-card reveal">
+        <div class="trust-head">
+          <p class="eyebrow">Privacy & security</p>
+          <h2>Private<br><span class="serif grad">by design.</span></h2>
+          <p>Children's information is the most sensitive data a school holds. Meridian is built so each person sees only what their role allows, and nothing more.</p>
+        </div>
+        <div class="trust-grid">
+          <div><span data-icon="shield"></span><b>Role-scoped access</b><p>A parent only ever sees their own children. Teachers see only the classes they teach.</p></div>
+          <div><span data-icon="key"></span><b>Strong password hashing</b><p>Passwords are stored as salted scrypt hashes, never as plain text.</p></div>
+          <div><span data-icon="clock"></span><b>Lockout on guessing</b><p>Repeated failed sign-ins lock that login for 15 minutes.</p></div>
+          <div><span data-icon="globe"></span><b>Strict sessions</b><p>HttpOnly, SameSite-strict cookies, plus CSRF checks on every change.</p></div>
+          <div><span data-icon="users"></span><b>Separate schools</b><p>Every school's data is walled off from every other school's.</p></div>
+          <div><span data-icon="spark"></span><b>No ads, no trackers</b><p>No advertising and no third-party analytics scripts, on any page.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── NUMBERS ───────── -->
+  <section class="numbers">
+    <div class="wrap">
+      <div class="num reveal"><b data-count="13">13</b><span>grade levels, from kindergarten to graduation</span></div>
+      <div class="num reveal"><b data-count="4">4</b><span>tailored portals, for families, students, teachers and leaders</span></div>
+      <div class="num reveal"><b data-count="0">0</b><span>apps to download. It works in any browser</span></div>
+      <div class="num reveal"><b data-count="1">1</b><span>thread for every conversation, both sides together</span></div>
+    </div>
+  </section>
+
+  <!-- ───────── CTA ───────── -->
+  <section class="cta" id="start">
+    <div class="wrap">
+      <div class="cta-card reveal">
+        <canvas id="ctaGlobe" aria-hidden="true"></canvas>
+        <div class="cta-copy">
+          <p class="eyebrow">Get started</p>
+          <h2>Bring your school<br><span class="serif grad">onto the meridian.</span></h2>
+          <p>Create your school in under a minute. You'll be its first administrator: add teachers and families, build classes for any grade, and send your first announcement today.</p>
+          <div class="cta-row">
+            <a class="btn aurora" href="/register">Create your school <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn ghost" href="/login">Sign in or try the demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a class="logo" href="/"><span data-logo></span><span><b>Meridian</b><i>School · Home</i></span></a>
+    <p class="mono">© <span id="year"></span> Meridian · Built for schools and families everywhere</p>
+    <div class="footer-links"><a href="/login">Sign in</a><a href="/register">Add your school</a></div>
+  </div>
+</footer>
+
+<script src="/assets/js/common.js"></script>
+<script src="/assets/js/landing.js"></script>
+</body>
+</html>
